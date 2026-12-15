@@ -369,7 +369,9 @@ using (var apiClient = new TLDLookupAPIClient("[YOUR_API_KEY]"))
     "tld": "com",
     "found": true,
     "type": "generic",
-    "organization": "VeriSign Global Registry Services"
+    "organization": "VeriSign Global Registry Services",
+    "delegated": true,
+    "status": "active"
   }
 }
 ```

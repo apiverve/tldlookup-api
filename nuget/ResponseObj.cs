@@ -43,6 +43,12 @@ namespace APIVerve.API.TLDLookup
 
         [JsonProperty("organization")]
         public string Organization { get; set; }
+
+        [JsonProperty("delegated")]
+        public bool? Delegated { get; set; }
+
+        [JsonProperty("status")]
+        public string Status { get; set; }
     }
 
     public partial class Premium
