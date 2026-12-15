@@ -60,12 +60,16 @@ class TldlookupData {
   bool? found;
   String? type;
   String? organization;
+  bool? delegated;
+  String? status;
 
   TldlookupData({
     this.tld,
     this.found,
     this.type,
     this.organization,
+    this.delegated,
+    this.status,
   });
 
   factory TldlookupData.fromJson(Map<String, dynamic> json) => TldlookupData(
@@ -73,6 +77,8 @@ class TldlookupData {
       found: json['found'],
       type: json['type'],
       organization: json['organization'],
+      delegated: json['delegated'],
+      status: json['status'],
     );
 }
 

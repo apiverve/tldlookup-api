@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_tldlookup: ^1.2.7
+  apiverve_tldlookup: ^1.2.8
 ```
 
 Then run:
@@ -55,7 +55,9 @@ void main() async {
     "tld": "com",
     "found": true,
     "type": "generic",
-    "organization": "VeriSign Global Registry Services"
+    "organization": "VeriSign Global Registry Services",
+    "delegated": true,
+    "status": "active"
   }
 }
 ```
