@@ -29,6 +29,8 @@ declare module '@apiverve/tldlookup' {
       found:        boolean | null;
       type:         null | string;
       organization: null | string;
+      delegated:    boolean | null;
+      status:       null | string;
   }
 
   export default class tldlookupWrapper {
