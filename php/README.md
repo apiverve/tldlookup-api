@@ -72,7 +72,9 @@ $client = new Client(
     "tld": "com",
     "found": true,
     "type": "generic",
-    "organization": "VeriSign Global Registry Services"
+    "organization": "VeriSign Global Registry Services",
+    "delegated": true,
+    "status": "active"
   }
 }
 ```
