@@ -57,6 +57,8 @@ paths:
                   found: true
                   type: generic
                   organization: VeriSign Global Registry Services
+                  delegated: true
+                  status: active
         '401':
           description: Your request was not authorized, or your API Key was invalid
         '404':
