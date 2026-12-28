@@ -1,7 +1,7 @@
 {
     "name": "apiverve/tldlookup",
     "description": "TLD Lookup retrieves information about any top-level domain including its type (generic, country-code, sponsored) and the sponsoring organization responsible for managing it.",
-    "version": "1.2.8",
+    "version": "1.2.9",
     "type": "library",
     "license": "MIT",
     "authors": [
